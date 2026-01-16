@@ -1,0 +1,107 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+}
+
+/* Header */
+header {
+  background: #333;
+  color: #fff;
+  padding: 20px 0;
+  display: flex;
+
+}
+.logo{
+  height: 100px;
+  width: auto;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+/* Sections */
+.section {
+  padding: 40px 0;
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+}
+.dart{ 
+  width: 100px;
+  height: auto;
+}
+
+.super{
+  width: 100px;
+  height: auto;
+}
+
+.farm{
+  width: 100px;
+  height: auto;
+}
+
+.section:nth-child(even) {
+  background: #f4f4f4;
+}
+
+.content{
+  display: flex;
+  flex-direction: column;
+}
+.like{
+  max-width: 50px;
+  max-height: 50px;
+}
+.top{
+  display: flex;
+  justify-content: center;
+}
+
+.bottom{
+  display: flex;
+  justify-content: flex-end;
+}
+/* Footer */
+footer {
+  background: #333;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
